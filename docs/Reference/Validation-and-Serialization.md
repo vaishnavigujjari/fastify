@@ -992,8 +992,9 @@ with the following payload:
 ```js
 {
   "statusCode": 400,
+  "code": "FST_ERR_VALIDATION",
   "error": "Bad Request",
-  "message": "body should have required property 'name'"
+  "message": "body must have required property 'name'"
 }
 ```
 
